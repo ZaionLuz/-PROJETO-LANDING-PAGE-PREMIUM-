@@ -5,6 +5,7 @@ export const clinic = {
  address: 'Rua Rui Barbosa, 395 — Aterro', city: 'Aracati — Ceará',
  mapsAddress: 'Rua Rui Barbosa, 395, Aterro, Aracati, Ceará, Brasil', days: 'Segunda a sexta-feira, das 15h30 às 18h30',
  phone: '+558882292109', phoneDisplay: '+55 88 8229-2109', phoneConfirmed: true,
+ phone2: '+5588997521669', phone2Display: '(88) 99752-1669', phone2Label: 'Tim consultório',
  whatsapp: '558882292109', whatsappConfirmed: true,
  logo: '/assets/logo.png', // '/assets/logo.webp': inserir o arquivo ORIGINAL fornecido pela cliente.
  canonical: '', // URL HTTPS final; ativa canonical e Schema.org.
