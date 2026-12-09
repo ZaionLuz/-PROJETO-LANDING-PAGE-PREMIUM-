@@ -10,3 +10,26 @@
 .brand-center .art-line{position:absolute;left:50%;bottom:16%;margin:0;transform:translateX(-50%)}
 .brand-center p{position:absolute;left:0;right:0;bottom:2%;margin:0}
 @media(max-width:700px){.brand-center .logo.large{width:74%}.brand-center .art-line,.brand-center p{display:none}}
+
+/* Refinamento profissional: tipografia e legibilidade (paleta mantida) */
+:root{font-family:'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.signature,.wordmark span,.card-top span,.brand-center p,.address-art strong,.address-art>span{font-family:'Cormorant Garamond',Georgia,serif}
+h1,h2{letter-spacing:-.02em;font-weight:500}h1{line-height:1.04}h2{font-size:clamp(38px,4vw,58px);line-height:1.08}h3{font-size:27px;font-weight:500}
+p{font-size:15px}
+.eyebrow{font-size:11.5px;letter-spacing:2.6px}
+.nav nav{font-size:13.5px;letter-spacing:.2px}.nav nav a{position:relative}.nav nav a:after{content:'';position:absolute;left:0;right:100%;bottom:9px;height:1px;background:#e8b9a7;transition:right .25s}.nav nav a:hover:after{right:0}
+.btn{font-size:13.5px;letter-spacing:.3px}
+.lead{font-size:17px;max-width:470px}.text-link{font-size:13px}.hero-note{font-size:12.5px}.hero-bottom{font-size:13px}
+.about-copy p,.principles p,.location p,.contact-inner p{font-size:15.5px}
+.section-heading p:not(.eyebrow){font-size:14.5px}
+.card{border-radius:20px;box-shadow:0 1px 2px #422a320a}.card:hover{box-shadow:0 18px 40px #69313e14;border-color:#c38a9590}.card p{font-size:14.5px}.card-link{font-size:12.5px;letter-spacing:.3px}.card-link svg{transition:transform .2s}.card-link:hover svg{transform:translate(2px,-2px)}
+.card-top span{font-size:18px}
+.about-copy small,.contact-inner .eyebrow{font-size:11px}
+.contact-inner .contact-caption{font-size:12px}
+.address-art p{font-size:11px}.address-art a{font-size:13px}
+summary{font-size:16px;font-weight:500;color:#422a32}details p{font-size:14.5px}
+.footer-grid p,.footer-grid a,.footer-contact{font-size:13.5px}.footer-grid h3{font:600 12px 'Inter',Arial;letter-spacing:2px;text-transform:uppercase}.footer-contact{display:inline-block;color:#e8b9a7}
+.footer-bottom{font-size:11.5px}
+.phones small{font-size:10.5px}
+.art-caption{font-size:10px}
+@media(max-width:700px){.hero .eyebrow{font-size:10.5px}.hero-note{font-size:12px}.hero-bottom{font-size:12px}.contact-inner .eyebrow{font-size:10px}.art-caption{font-size:8.5px}p{font-size:15px}}
